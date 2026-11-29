@@ -4,7 +4,7 @@
     "Terms of Service": {
       "fetch": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
       "select": "main",
-      "executeClientScripts": true
+      "remove": ".animationtoggle"
     },
     "Privacy Policy": {
       "fetch": "https://privacy.microsoft.com/en-ie/privacystatement",
