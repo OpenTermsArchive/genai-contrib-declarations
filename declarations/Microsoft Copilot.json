@@ -7,8 +7,15 @@
       "executeClientScripts": true
     },
     "Privacy Policy": {
-      "fetch": "https://www.microsoft.com/en-us/privacy/privacystatement",
-      "select": "main"
+      "fetch": "https://privacy.microsoft.com/en-ie/privacystatement",
+      "select": [
+        "main"
+      ],
+      "remove": [
+        ".print-expand-action-bar",
+        ".expand-collapse-toggle-btn",
+        "a[href=\"#\"]"
+      ]
     }
   }
 }
