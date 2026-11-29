@@ -14,19 +14,12 @@
     "Privacy Policy": {
       "fetch": "https://privacy.microsoft.com/en-ie/privacystatement",
       "select": [
-        ".col:nth-child(3)",
-        "#areaheading-uidda881 > .row"
+        "main"
       ],
       "remove": [
-        ".expand_collapse",
-        ".div_print",
-        ".nav_content",
-        ".LearnMoreNavigation",
-        ".TopNavigation",
-        ".CollectingYourInfoRightNav",
-        ".gcc_cookies",
-        "#dvGroupModules",
-        "#dvServicesAgreement"
+        ".print-expand-action-bar",
+        ".expand-collapse-toggle-btn",
+        "a[href=\"#\"]"
       ]
     }
   }
