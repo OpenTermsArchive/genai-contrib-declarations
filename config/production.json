@@ -19,34 +19,59 @@
         }
       }
     },
-    "fetcher": {
-      "language": "en"
-    },
-    "notifier": {
-      "sendInBlue": {
-        "updatesListId": 0,
-        "updateTemplateId": 0
-      }
-    },
-    "reporter": {
-      "githubIssues": {
-        "repositories": {
-          "declarations": "OpenTermsArchive/genai-contrib-declarations",
-          "versions": "OpenTermsArchive/genai-contrib-versions",
-          "snapshots": "OpenTermsArchive/genai-contrib-snapshots"
+    "tracking-results": {
+      "storage": {
+        "git": {
+          "repository": "git@github.com:OpenTermsArchive/genai-contrib-tracking-results.git",
+          "path": "./data/tracking-results",
+          "publish": true
         }
       }
+    },
+    "fetcher": {
+      "language": "en-GB, en"
     },
     "dataset": {
       "title": "GenAI Contrib",
       "versionsRepositoryURL": "https://github.com/OpenTermsArchive/genai-contrib-versions"
     },
     "logger": {
-      "timestampPrefix": false
+      "timestampPrefix": false,
+      "smtp": {
+        "host": "smtp-relay.brevo.com",
+        "port": 2525,
+        "username": "admin@opentermsarchive.org"
+      }
     },
     "collection-api": {
       "port": 3000,
-      "basePath": "/collection-api"
+      "basePath": "/collection-api",
+      "feed": {
+        "versionUrlTemplate": "https://github.com/OpenTermsArchive/genai-contrib-versions/commit/%VERSION_ID"
+      }
+    }
+  },
+  "@opentermsarchive/issue-reporter": {
+    "type": "github",
+    "repositories": {
+      "declarations": "OpenTermsArchive/genai-contrib-declarations",
+      "versions": "OpenTermsArchive/genai-contrib-versions",
+      "snapshots": "OpenTermsArchive/genai-contrib-snapshots"
+    },
+    "collectionApi": {
+      "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "logger": {
+      "timestampPrefix": false,
+      "sendMailOnError": {
+        "to": "admin@opentermsarchive.org",
+        "from": "noreply@opentermsarchive.org"
+      },
+      "smtp": {
+        "host": "smtp-relay.brevo.com",
+        "port": 2525,
+        "username": "admin@opentermsarchive.org"
+      }
     }
   }
 }
