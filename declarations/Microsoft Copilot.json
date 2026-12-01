@@ -2,14 +2,9 @@
   "name": "Microsoft Copilot",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://www.bing.com/new/termsofuse?setlang=en",
-      "select": [
-        "#page_content"
-      ],
-      "remove": [
-        ".cdx_mkt_brand"
-      ],
-      "executeClientScripts": true
+      "fetch": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+      "select": "main",
+      "remove": ".animationtoggle"
     },
     "Privacy Policy": {
       "fetch": "https://privacy.microsoft.com/en-ie/privacystatement",
@@ -17,6 +12,7 @@
         "main"
       ],
       "remove": [
+        ".inPageNavigationV2",
         ".print-expand-action-bar",
         ".expand-collapse-toggle-btn",
         "a[href=\"#\"]"
