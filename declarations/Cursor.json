@@ -17,6 +17,7 @@
         "article .grid"
       ],
       "remove": [
+        "#contents",
         ".anchor-link"
       ],
       "executeClientScripts": true
