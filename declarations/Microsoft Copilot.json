@@ -12,6 +12,7 @@
         "main"
       ],
       "remove": [
+        ".inPageNavigationV2",
         ".print-expand-action-bar",
         ".expand-collapse-toggle-btn",
         "a[href=\"#\"]"
