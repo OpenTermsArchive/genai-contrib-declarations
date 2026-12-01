@@ -2,16 +2,23 @@
   "name": "Cursor",
   "terms": {
     "Terms of Service": {
-      "fetch": "https://www.cursor.com/terms-of-service",
+      "fetch": "https://cursor.com/terms-of-service",
       "select": [
-        ".page"
+        "article .grid"
+      ],
+      "remove": [
+        ".anchor-link"
       ],
       "executeClientScripts": true
     },
     "Privacy Policy": {
-      "fetch": "https://www.cursor.com/privacy",
+      "fetch": "https://cursor.com/privacy",
       "select": [
-        ".page"
+        "article .grid"
+      ],
+      "remove": [
+        "#contents",
+        ".anchor-link"
       ],
       "executeClientScripts": true
     }
