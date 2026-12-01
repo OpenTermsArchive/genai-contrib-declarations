@@ -1,0 +1,28 @@
+{
+  "Terms of Service": [
+    {
+      "fetch": "https://chat.qwen.ai/legal-agreement/terms-of-service",
+      "executeClientScripts": true,
+      "select": [
+        ".legalPage"
+      ],
+      "remove": [
+        "img[src*=\"qwen_icon\"]"
+      ],
+      "validUntil": "2026-09-28T19:09:38Z"
+    }
+  ],
+  "Privacy Policy": [
+    {
+      "fetch": "https://chat.qwen.ai/legal-agreement/privacy-policy",
+      "executeClientScripts": true,
+      "select": [
+        ".legalPage"
+      ],
+      "remove": [
+        "img[src*=\"qwen_icon\"]"
+      ],
+      "validUntil": "2026-09-28T19:09:51Z"
+    }
+  ]
+}
