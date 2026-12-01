@@ -9,6 +9,17 @@
         ".cdx_mkt_brand"
       ],
       "validUntil": "2024-02-09T12:30:18Z"
+    },
+    {
+      "fetch": "https://www.bing.com/new/termsofuse?setlang=en",
+      "select": [
+        "#page_content"
+      ],
+      "remove": [
+        ".cdx_mkt_brand"
+      ],
+      "executeClientScripts": true,
+      "validUntil": "2026-09-09T07:08:01Z"
     }
   ],
   "Privacy Policy": [
@@ -29,6 +40,25 @@
         "#dvServicesAgreement"
       ],
       "validUntil": "2025-01-17T12:31:48Z"
+    },
+    {
+      "fetch": "https://privacy.microsoft.com/en-ie/privacystatement",
+      "select": [
+        ".col:nth-child(3)",
+        "#areaheading-uidda881 > .row"
+      ],
+      "remove": [
+        ".expand_collapse",
+        ".div_print",
+        ".nav_content",
+        ".LearnMoreNavigation",
+        ".TopNavigation",
+        ".CollectingYourInfoRightNav",
+        ".gcc_cookies",
+        "#dvGroupModules",
+        "#dvServicesAgreement"
+      ],
+      "validUntil": "2025-12-06T07:05:17Z"
     }
   ]
 }
