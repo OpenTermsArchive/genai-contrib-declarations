@@ -1,0 +1,74 @@
+{
+  "name": "Mistral Vibe",
+  "terms": {
+    "Terms of Service": {
+      "fetch": "https://legal.mistral.ai/terms/eu-consumers-terms-of-service/",
+      "select": [
+        "header h1",
+        "header p",
+        "[data-terms-content]"
+      ]
+    },
+    "Privacy Policy": {
+      "fetch": "https://legal.mistral.ai/terms/privacy-policy/",
+      "select": [
+        "header h1",
+        "header p",
+        "[data-terms-content]"
+      ]
+    },
+    "Trackers Policy": {
+      "fetch": "https://legal.mistral.ai/terms/cookie-policy/",
+      "select": [
+        "header h1",
+        "header p",
+        "[data-terms-content]"
+      ]
+    },
+    "Commercial Terms": {
+      "combine": [
+        {
+          "fetch": "https://legal.mistral.ai/terms/commercial-terms-of-service/",
+          "select": [
+            "header h1",
+            "header p",
+            "[data-terms-content]"
+          ]
+        },
+        {
+          "fetch": "https://legal.mistral.ai/terms/additional-terms/",
+          "select": [
+            "header h1",
+            "header p",
+            "[data-terms-content]"
+          ]
+        }
+      ]
+    },
+    "Data Processor Agreement": {
+      "combine": [
+        {
+          "fetch": "https://legal.mistral.ai/terms/data-processing-addendum/",
+          "select": [
+            "header h1",
+            "header p",
+            "[data-terms-content]"
+          ]
+        },
+        {
+          "fetch": "https://trust.mistral.ai/subprocessors",
+          "executeClientScripts": true,
+          "select": [
+            "table"
+          ]
+        }
+      ]
+    },
+    "Imprint": {
+      "fetch": "https://mistral.ai/legal/",
+      "select": [
+        "section"
+      ]
+    }
+  }
+}
