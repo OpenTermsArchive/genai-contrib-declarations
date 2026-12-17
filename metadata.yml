@@ -12,6 +12,7 @@ dataset: http://86.54.83.121/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/genai-contrib-declarations
 versions: https://github.com/OpenTermsArchive/genai-contrib-versions
 snapshots: https://github.com/OpenTermsArchive/genai-contrib-snapshots
+trackingResults: https://github.com/OpenTermsArchive/genai-contrib-tracking-results
 donations: https://opencollective.com/opentermsarchive/projects/genai-contrib
 logo: https://opentermsarchive.org/images/collections/generative-ai.png
 languages: [en]
