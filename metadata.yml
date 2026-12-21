@@ -8,7 +8,7 @@ description: |
   
   At the end of the research project, the collection was taken over by volunteers and open to all contributions.
 
-dataset: https://github.com/OpenTermsArchive/genai-contrib-versions/releases
+dataset: http://86.54.83.121/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/genai-contrib-declarations
 versions: https://github.com/OpenTermsArchive/genai-contrib-versions
 snapshots: https://github.com/OpenTermsArchive/genai-contrib-snapshots
